@@ -111,19 +111,6 @@ problems, and figuring out how to solve them.
 - **PR [#4307](https://github.com/newton-physics/newton/pull/4307) — USD Joint-State Units (Merged):** Imported angular joint
   velocities were 57.3× too large. The importer now converts deg/s to rad/s for revolute, D6 and merged joints.
 
-### MuJoCo Warp (google-deepmind/mujoco_warp, ~1.6k★) — MuJoCo on NVIDIA Warp
-
-- **PR [#1800](https://github.com/google-deepmind/mujoco_warp/pull/1800) — Batched `set_const` Outputs (Open):**
-  Fields that `set_const` derives per world from batched sources (`geom_aabb`, `geom_rbound`,
-  `body_subtreemass`) kept a single row, so every world overwrote the same values. `put_model` now batches them
-  with their sources, and `set_const` rejects an output with fewer rows than the worlds it computes.
-
-- **PR [#1926](https://github.com/google-deepmind/mujoco_warp/pull/1926) — Contact Parameter Override Flag (Open):**
-  Implemented MuJoCo's `override` enable flag, which MJWarp previously refused to load: `o_margin`, `o_solref`,
-  `o_solimp` and `o_friction` become per-world (batchable) options applied in the shared contact-parameter helpers of
-  every narrowphase, with the NxN/SAP broadphase expansion mirroring MuJoCo's `makeAAMM`; parity-tested against MuJoCo
-  for both broadphases and two heterogeneous worlds.
-
 ### Warp (NVIDIA/warp, ~7.3k★) — NVIDIA's Python Framework for GPU Simulation and Differentiable Programming
 
 - **PR [#2281](https://github.com/NVIDIA/warp/pull/2281) — Gradients of `wp.frac()` and Vector `wp.mod()` (Open):**
