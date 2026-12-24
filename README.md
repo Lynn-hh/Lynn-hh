@@ -24,8 +24,7 @@ the tradeoffs between elegant ideas and real-world constraints. I love learning 
 problems, and figuring out how to solve them.
 
 - 🤖 **Robotics Reinforcement Learning** — I trained contact-rich manipulation policies in NVIDIA Isaac Lab and
-  transferred them from simulation to real robots. I'm a contributor to Isaac Lab, the Newton physics engine
-  and MuJoCo Warp.
+  transferred them from simulation to real robots. I'm a contributor to Isaac Lab and the Newton physics engine.
 - 🦾 **ROS 2** — I bridge learned policies to real robot stacks, and I built armguard-mcp, a safety-first MCP
   server that lets LLM agents operate ROS 2 robot arms.
 - 🧠 **AI Agents** — I build VLM-driven agents that perceive, reason over policy, and act in a closed
