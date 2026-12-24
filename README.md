@@ -103,7 +103,7 @@ problems, and figuring out how to solve them.
   - Passes the coefficient to the Kamino solver.
   - The change is backward-compatible, and it is the first step toward stick-slip contact
     ([#3560](https://github.com/newton-physics/newton/issues/3560)).
-- **PR [#4897](https://github.com/newton-physics/newton/pull/4897) — MJCF/USD `filterparent` and Weld-Group Collision Filters (Open):**
+- **PR [#4897](https://github.com/newton-physics/newton/pull/4897) — MJCF/USD `filterparent` and Weld-Group Collision Filters (Merged):**
   The importers honor `<flag filterparent="disable"/>` and the USD `mjc:flag:filterparent` scene flag.
   `ModelBuilder` filters parent-child collisions by weld group, as MuJoCo does, and `SolverMuJoCo` exports
   Newton's filter pairs instead of relying on MuJoCo's own parent rule, so a joint that opts out of the filter
